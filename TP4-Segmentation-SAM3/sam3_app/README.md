@@ -45,7 +45,7 @@ python app.py --port 8080      # autre port
 Au premier lancement, les poids (~3,5 Go) sont téléchargés.
 
 ## Lancement sur Google Colab (sans GPU local)
-Ouvrir `Lancer_dans_Colab.ipynb`, activer le GPU, exécuter les cellules dans l'ordre. L'application démarre avec un lien public `https://xxxx.gradio.live`.
+Le notebook `Application_SAM3_execute.ipynb` montre l'application exécutée et testée en local. Pour Colab : ouvrir `Lancer_dans_Colab.ipynb`, activer le GPU, exécuter les cellules dans l'ordre. L'application démarre avec un lien public `https://xxxx.gradio.live`.
 
 ## Utilisation
 1. Charger une image.
