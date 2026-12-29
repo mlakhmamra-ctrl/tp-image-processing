@@ -1,0 +1,7 @@
+# Dependances de l'interface (SAM 3 et PyTorch s'installent a part, voir README.md)
+# NB : numpy est impose par SAM 3 lui-meme (pip install -e ".[notebooks]"), ne pas le fixer ici.
+gradio>=4.0
+matplotlib>=3.5
+pandas
+pillow>=10.1
+huggingface_hub
